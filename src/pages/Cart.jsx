@@ -68,7 +68,8 @@ const Cart = () => {
       </div>
       <div className="col-span-3 ">
 <div className="bg-gray-50 rounded-md px-5 py-3">
-<h2 className="font-semibold text-gray-800">Summary</h2>
+<h2 className="font-semibold text-gray-800 border-b
+border-gray-200 ">Summary</h2>
 </div>
       </div>
       </div>
