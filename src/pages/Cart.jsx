@@ -72,7 +72,7 @@ const Cart = () => {
 border-gray-200 pb-3 mb-3 ">Summary</h2>
 <div className="flex justify-between">
 <div className="text-gray-800">Subtotal</div>
-<div className="text-gray-800"></div>
+<div className="text-gray-800">$1000</div>
 </div>
 </div>
       </div>
