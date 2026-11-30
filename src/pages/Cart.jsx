@@ -75,7 +75,7 @@ border-gray-200 pb-3 mb-3 ">Summary</h2>
 <div className="text-gray-800">$1000</div>
 </div>
 <Link className="bg-green-400 px-5 py-2 ms-3 text-md rounded-md text-gray-800">
-        Login
+        Proceed To Checkout
         </Link>
 </div>
       </div>
