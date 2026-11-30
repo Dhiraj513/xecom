@@ -26,7 +26,7 @@ const Header = () => {
         </Link>
 
         <Link className="bg-green-400 px-5 py-2 ms-3 text-md rounded-md text-gray-800">
-        Proceed to checkout
+        Login
         </Link>
       </nav>
       </div>
