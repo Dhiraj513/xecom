@@ -77,6 +77,7 @@ border-gray-200 pb-3 mb-3 ">Summary</h2>
 <div className="flex pt-3">
 <Link className="bg-green-400 px-5 py-2 w-full text-center text-md rounded-md text-gray-800">
         Proceed To Checkout
+        how to checkout
         </Link>
         </div>
 </div>
