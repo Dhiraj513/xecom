@@ -22,7 +22,7 @@ const Cart = () => {
     </div>
      <div className="max-w-360 lg:px-8 px-5 mx-auto py-5">
       <div className="grid grid-cols-12 text-gray-800 gap-5">
-      <div className="col-span-9 ">
+      <div className="lg:col-span-9 col-span-12">
       {/*Cart Items*/}
       <table className="w-full">
         <thead className="bg-gray-50">
