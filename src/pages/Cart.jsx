@@ -66,7 +66,7 @@ const Cart = () => {
 
       </table>
       </div>
-      <div className="col-span-3 ">
+      <div className="lg:col-span-3 col-span-12 ">
 <div className="bg-gray-50 rounded-md px-5 py-3">
 <h2 className="font-semibold text-gray-800 border-b
 border-gray-200 pb-3 mb-3 ">Summary</h2>
