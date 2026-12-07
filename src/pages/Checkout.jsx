@@ -31,8 +31,6 @@ const Checkout = () => {
             <form></form>
 
             </div>
-            <h2 className='text-2xl font-semibold pb-3 border-b border-gray-200 mb-3'>Billing Details</h2>
-            <form></form>
           </div>
 
           {/*Cart Summary */}
