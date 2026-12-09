@@ -26,7 +26,7 @@ const Checkout = () => {
 
           {/*Billing Form */}
           <div className='col-span-8'>
-            <div className='shadow-lg rounde-md p-4'>
+            <div className='shadow-lg rounde-md px-5 py-4'>
                <h2 className='text-2xl font-semibold pb-3 border-b border-gray-200 mb-3'>Billing Details</h2>
             <form></form>
 
