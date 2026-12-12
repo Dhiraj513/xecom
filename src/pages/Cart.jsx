@@ -89,3 +89,4 @@ text-md rounded-md text-gray-800 hover:bg-gray-900 hover:text-white">
 }
 
 export default Cart
+cart
