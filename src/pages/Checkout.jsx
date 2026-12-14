@@ -34,6 +34,11 @@ const Checkout = () => {
                       placeholder='Enter Name' 
                       type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
               </div>
+              <div>
+                <input
+                      placeholder='Enter Email' 
+                      type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
+              </div>
             </form>
 
             </div>
