@@ -28,7 +28,11 @@ const Checkout = () => {
           <div className='col-span-8'>
             <div className='shadow-lg rounde-md px-6 py-5 border-gray-100'>
                <h2 className='text-2xl font-semibold pb-3 border-b border-gray-200 mb-3'>Billing Details</h2>
-            <form className='space-y-3'></form>
+            <form className='space-y-3'>
+              <div>
+                <input type='text' className='border border-gray-200 px-3 py-2 rounded-md'/>
+              </div>
+            </form>
 
             </div>
           </div>
