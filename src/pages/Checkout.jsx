@@ -42,7 +42,7 @@ const Checkout = () => {
                       </div>
                       <div>
                       <input
-                      placeholder='Enter Email' 
+                      placeholder='Enter phone number' 
                       type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
                       </div>
               </div>
