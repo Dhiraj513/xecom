@@ -37,13 +37,34 @@ const Checkout = () => {
               <div className='grid grid-cols-2 gap-3'>
                 <div>
                 <input
-                      placeholder='Enter Email' 
+                      placeholder='Email' 
                       type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
                       </div>
                       <div>
                       <input
-                      placeholder='Enter phone number' 
+                      placeholder='phone number' 
                       type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
+                      </div>
+              </div>
+              <div>
+                <textarea 
+                placeholder='address'
+                className='border border-gray-200 px-3 py-3 w-full rounded-md'
+                rows={3}
+                >
+
+                </textarea>
+                <div className='grid grid-cols-2 gap-3'>
+                <div>
+                <input
+                      placeholder='State' 
+                      type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
+                      </div>
+                      <div>
+                      <input
+                      placeholder='City' 
+                      type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
+                      </div>
                       </div>
               </div>
             </form>
