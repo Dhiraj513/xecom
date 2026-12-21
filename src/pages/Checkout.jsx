@@ -79,6 +79,9 @@ const Checkout = () => {
 
           {/*Cart Summary */}
           <div className='col col-span-4'>
+            <div className='rounded-md bg-gray-50 p-5 shadow-md'>
+
+            </div>
             
           </div>
         </div>
