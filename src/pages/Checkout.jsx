@@ -67,6 +67,11 @@ const Checkout = () => {
                       </div>
                       </div>
               </div>
+              <div>
+                <input
+                      placeholder='Zipcode' 
+                      type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
+              </div>
             </form>
 
             </div>
