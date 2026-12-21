@@ -31,7 +31,7 @@ const Checkout = () => {
             <form className='space-y-3'>
               <div>
                 <input
-                      placeholder='Enter Name' 
+                      placeholder='Name' 
                       type='text' className='border border-gray-200 px-3 py-3 w-full rounded-md'/>
               </div>
               <div className='grid grid-cols-2 gap-3'>
