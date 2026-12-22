@@ -86,6 +86,8 @@ const Checkout = () => {
             <div></div>
             {/*title, size, qty */}
             <div></div>
+            {/*price */}
+            <div></div>
           </div>
             </div>
             
