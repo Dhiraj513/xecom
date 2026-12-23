@@ -85,14 +85,17 @@ const Checkout = () => {
           <div className='grid grid-cols-12'>
             {/*iamge */}
             <div className='col-span-2'>
-              <img src={ProductImg} className="w-16" alt='' />
+              <img src={ProductImg} className="w-10 rounded-md bg-slate-50" alt='' />
 
             </div>
 
             {/*title, size, qty */}
-
-            <div>
-
+           
+            <div className='col-span-8'>
+             {/* Title */}
+             <h3 className='text-gray-700 text-se'>
+              Nice white jacket for women
+             </h3>
             </div>
             {/*price */}
             <div className='col-span-2'>
