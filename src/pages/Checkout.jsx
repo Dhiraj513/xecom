@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import Layout from '../components/layouts/Layout'
 import { MdOutlineKeyboardArrowRight } from 'react-icons/md'
+import ProductImg from "../assets/product1.png";
 const Checkout = () => {
   return (
     <Layout>
@@ -83,11 +84,20 @@ const Checkout = () => {
           <h2 className='text-2xl text-gray-800font-semibold pb-3 border-b border-gray-200 mb-3'>Order Summary</h2>
           <div className='grid grid-cols-12'>
             {/*iamge */}
-            <div></div>
+            <div>
+              <img src={ProductImg} className="w-16" alt='' />
+
+            </div>
+
             {/*title, size, qty */}
-            <div></div>
+
+            <div>
+
+            </div>
             {/*price */}
-            <div></div>
+            <div>
+
+            </div>
           </div>
             </div>
             
