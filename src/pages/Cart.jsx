@@ -37,7 +37,7 @@ const Cart = () => {
             <td className=" py-3 text-left">
               <div className="flex gap-4">
                 <div className="bg-slate-50 p-2 rounded-md">
-                <img src={ProductImg} className="w-16" />
+                <img src={ProductImg} className="w-16" alt='' />
               </div>
               <div className="flex flex-col ">
                 <h2 className="text-gray-800 font-semibold">Nice jacket for woman</h2>

@@ -84,7 +84,7 @@ const Checkout = () => {
           <h2 className='text-2xl text-gray-800font-semibold pb-3 border-b border-gray-200 mb-3'>Order Summary</h2>
           <div className='grid grid-cols-12'>
             {/*iamge */}
-            <div>
+            <div className='col-span-2'>
               <img src={ProductImg} className="w-16" alt='' />
 
             </div>
@@ -95,7 +95,7 @@ const Checkout = () => {
 
             </div>
             {/*price */}
-            <div>
+            <div className='col-span-2'>
 
             </div>
           </div>
