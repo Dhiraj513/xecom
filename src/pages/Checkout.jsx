@@ -93,7 +93,7 @@ const Checkout = () => {
            
             <div className='col-span-8'>
              {/* Title */}
-             <h3 className='text-gray-700 text-se'>
+             <h3 className='text-gray-700 font-semibold'>
               Nice white jacket for women
              </h3>
             </div>
