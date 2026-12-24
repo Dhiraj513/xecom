@@ -96,6 +96,9 @@ const Checkout = () => {
              <h3 className='text-gray-700 font-semibold'>
               Nice white jacket for women
              </h3>
+             <div className='flex'>
+
+             </div>
             </div>
             {/*price */}
             <div className='col-span-2'>
