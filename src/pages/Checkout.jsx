@@ -98,6 +98,7 @@ const Checkout = () => {
              </h3>
              <div className='flex'>
               <div>Size<span>L</span></div>
+              <div>Qty<span>2</span></div>
 
              </div>
             </div>
