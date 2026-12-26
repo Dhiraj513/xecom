@@ -97,8 +97,8 @@ const Checkout = () => {
               Nice white jacket for women
              </h3>
              <div className='flex'>
-              <div>Size:<span>L</span></div>
-              <div>Qty:<span>2</span></div>
+              <div className='text-gray-600'>Size:<span className='text-gray-800' >L</span></div>
+              <div className='text-gray-600'>Qty:<span className='text-gray-800'>2</span></div>
 
              </div>
             </div>
