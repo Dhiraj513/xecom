@@ -80,10 +80,10 @@ const Checkout = () => {
 
           {/*Cart Summary */}
           <div className='col col-span-4'>
-            <div className='rounded-md bg-gray-50 p-5 shadow-md'>
+            <div className='rounded-md bg-gray-50 p-5 shadow-md mb-3'>
           <h2 className='text-2xl text-gray-800font-semibold pb-3 border-b border-gray-200 mb-3'>Order Summary</h2>
-          <div className='grid grid-cols-12 gap-5'>
-            {/*iamge */}
+          <div className='grid grid-cols-12 gap-5 mb-3'>
+            {/*Iamge */}
             <div className='col-span-1'>
               <img src={ProductImg} className="w-full rounded-md bg-slate-50" alt='' />
 
