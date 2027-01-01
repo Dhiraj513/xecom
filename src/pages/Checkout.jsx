@@ -140,7 +140,7 @@ const Checkout = () => {
 
           <div className='flex justify-between'>
             <div>Subtotal</div>
-
+              <div>100</div>
           </div>
             </div>
             
