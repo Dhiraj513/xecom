@@ -138,7 +138,7 @@ const Checkout = () => {
             </div>
           </div>
 
-          <div className='flex justify-between'>
+          <div className='flex text-sm text-gray-800 justify-between'>
             <div>Subtotal</div>
               <div>100</div>
           </div>
